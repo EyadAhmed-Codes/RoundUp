@@ -1,4 +1,5 @@
 --[[
+    THIS SCRIPT IS ENTIRELY MADE BY @eyado2122_1 on roblox, @eyado2122_1 / hehe_boiaguy#1321 ON DISCORD!
 	PlayerDataManager
 	Server Script - ServerScriptService
 
